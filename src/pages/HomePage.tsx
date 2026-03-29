@@ -79,12 +79,6 @@ export function HomePage({ onNavigateToShowcase }: HomePageProps) {
           </span>
         </h1>
 
-        <p className='mx-auto mb-10 max-w-2xl text-lg text-muted-foreground'>
-          React 19, TypeScript, Tailwind CSS v4, shadcn/ui가 미리 설정된 프로덕션 레디 스타터킷.
-          <br />
-          불필요한 설정 없이 바로 개발을 시작하세요.
-        </p>
-
         <div className='flex items-center justify-center gap-4'>
           <Button size='lg' onClick={onNavigateToShowcase}>
             <LayoutGridIcon />
@@ -106,7 +100,7 @@ export function HomePage({ onNavigateToShowcase }: HomePageProps) {
         </div>
 
         <div className='grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3'>
-          {techStack.map(tech => (
+          {techStack.map((tech) => (
             <Card key={tech.name} className='transition-shadow hover:shadow-md'>
               <CardHeader className='pb-3'>
                 <div className='flex items-center justify-between'>
